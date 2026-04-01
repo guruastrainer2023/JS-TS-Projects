@@ -1,0 +1,14 @@
+h1,h2{
+    width: 50%;
+    height: 2cm;
+    background-color: blue;
+    color: white;
+    border-radius: 5px;
+    text-align: center;
+    margin: 5mm;
+    padding: 3mm;
+}
+body{
+    margin: 1cm;
+    border: solid thin black;
+}
